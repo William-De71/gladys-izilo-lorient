@@ -1,0 +1,17 @@
+Gladys IziLo Lorient integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS), the real-time trip updates and the service alerts
+(GTFS-RT) come from the open data of IziLo, the public transport of Lorient
+Agglomération (operated by RATP Dev), published on
+https://transport.data.gouv.fr/datasets/horaires-theoriques-du-reseau-izilo-format-gtfs-de-lorient-agglomeration
+under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: Lorient
+Agglomération, IziLo. The widgets show the source (IziLo) and the time of each
+reading. The files under test/fixtures are extracts of these data (the trip
+updates of the fixtures are written by the tests), kept under the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+IziLo, RATP Dev or Lorient Agglomération.
